@@ -1,3 +1,1 @@
-# PODS
-
-Public assets owned by PODS.
+This is a file so Github does not delete empty folders
