@@ -1,3 +1,1 @@
-# MKTG
-
-Public assets owned by Marketing.
+This is a file so Github does not delete empty folders
