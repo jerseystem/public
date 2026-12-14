@@ -1,3 +1,1 @@
-# BOPS
-
-Public assets owned by Business Operations.
+This is a file so Github does not delete empty folders
